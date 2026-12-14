@@ -22,3 +22,6 @@ run/core/healthcheck/healthcheck
 .phplint.cache/
 build/versioning/tests
 tools/
+.code-review-graph/
+graphify-out/
+*.log
