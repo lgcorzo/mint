@@ -14,7 +14,7 @@ Maintained fork of [minio/mint](https://github.com/minio/mint) (archived upstrea
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Comprehensive S3 compatibility test suite executed during Dark Gravity release gates to ensure full API compliance across storage backends.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Comprehensive S3 compatibility test suite executed during Dark Gravity release gates to ensure full API compliance across storage backends.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
